@@ -1,0 +1,34 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Complete data files (ignore large CSVs but keep the folder structure)
+data/*.csv
+data/*.pcap
+data/*.zip
+
+# Logs
+*.log
+threat_report.pdf
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit
+.streamlit/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
